@@ -20,6 +20,8 @@ def sha(data):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--packages', action='store_true')
+    parser.add_argument('--evidence', type=Path, default=EVIDENCE,
+                        help='Evidence directory; use a separate directory for an experimental branch.')
     args = parser.parse_args()
     artifacts = []
     for loader, filename in [('forge','numen-forge-1.20.1-0.1.5-all.jar'),('fabric','numen-fabric-1.20.1-0.1.5.jar')]:
@@ -54,8 +56,8 @@ def main():
                         assert b'm_6846_' in code and b'getPlayerList' not in code, 'development mapping in production jar'
             assert not any('/gametest/' in name for name in mod.namelist())
         artifacts.append({'name': loader + '/' + filename,'bytes':len(data),'sha256':sha(data),'passed':True})
-    EVIDENCE.mkdir(parents=True, exist_ok=True)
-    (EVIDENCE / 'artifacts.json').write_text(json.dumps(artifacts,indent=2),encoding='utf-8')
+    args.evidence.mkdir(parents=True, exist_ok=True)
+    (args.evidence / 'artifacts.json').write_text(json.dumps(artifacts,indent=2),encoding='utf-8')
     if args.packages:
         for artifact in artifacts:
             standalone = VOICE / 'releases/mods' / artifact['name']
@@ -92,7 +94,7 @@ def main():
         assert voice_zip.with_suffix('.sha256.txt').read_text().split()[0] == sha(voice_zip.read_bytes())
         package_result = {'passed':True,'files_verified':len(checks),'lan_sha256':sha(data),
                           'voice_sha256':sha(voice_zip.read_bytes()),'source_commit':manifest['source_commit']}
-        (EVIDENCE/'packages.json').write_text(json.dumps(package_result,indent=2),encoding='utf-8')
+        (args.evidence/'packages.json').write_text(json.dumps(package_result,indent=2),encoding='utf-8')
         print(json.dumps(package_result))
     else:
         print(json.dumps(artifacts))

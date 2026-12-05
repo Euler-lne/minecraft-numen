@@ -1,0 +1,3681 @@
+{
+  "generated": "2026-12-05T11:42:40.097179+08:00",
+  "baseline": "27b6376afbb0428cb88a56edc152b4cf87a7702c",
+  "source": "8c570a44df0938251beaf8f8bc532486a73e2368",
+  "units": [
+    {
+      "module": "agent",
+      "tests": 296,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "script",
+      "tests": 42,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "ai",
+      "tests": 285,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "numen-api/common",
+      "tests": 1074,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "module": "numen/common",
+      "tests": 384,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "logs": [
+    {
+      "file": "forge-targeted-before-branch-retention.log",
+      "sha256": "1550f7e6562a9e439c08506066f92e1b88c366ceefc23e136b91c4f40ab9b61f",
+      "required": 21,
+      "requiredRuns": [
+        21
+      ],
+      "buildSucceeded": true
+    },
+    {
+      "file": "forge-targeted-final.log",
+      "sha256": "d68562291eb97ad3bf3e942d61573599a42ff235bb3c147ff8270920a7838d19",
+      "required": 21,
+      "requiredRuns": [
+        21
+      ],
+      "buildSucceeded": true
+    },
+    {
+      "file": "forge-targeted-first-failed.log",
+      "sha256": "872f6f061a52d189e5315a2123b8e208e3e86e94b7dfb46e1e5e6e9c558eeb20",
+      "required": null,
+      "requiredRuns": [],
+      "buildSucceeded": false
+    },
+    {
+      "file": "forge-targeted.log",
+      "sha256": "1550f7e6562a9e439c08506066f92e1b88c366ceefc23e136b91c4f40ab9b61f",
+      "required": 21,
+      "requiredRuns": [
+        21
+      ],
+      "buildSucceeded": true
+    },
+    {
+      "file": "full-platforms.log",
+      "sha256": "cb73d3703a9d307593f83ce2a24e03d49e3ee86b6743f175c9f0a7db2b0132a7",
+      "required": 927,
+      "requiredRuns": [
+        464,
+        463
+      ],
+      "buildSucceeded": true
+    },
+    {
+      "file": "prepare-release-and-planning-8192.log",
+      "sha256": "5d3ca16e4fedfd16a57a4f802908009b19e404b447018e023e53da56685781d5",
+      "required": null,
+      "requiredRuns": [],
+      "buildSucceeded": true
+    },
+    {
+      "file": "release.log",
+      "sha256": "a40f1ba094cf1992e8112c4f44fd51c08f42f680125ad33d6571e7cda572091c",
+      "required": null,
+      "requiredRuns": [],
+      "buildSucceeded": true
+    },
+    {
+      "file": "unit-first-failed.log",
+      "sha256": "2819bdcf51b4abcc8e37d4e542d6b1a5f0e1b9ece7df067fc841bc984945e4a9",
+      "required": null,
+      "requiredRuns": [],
+      "buildSucceeded": false
+    },
+    {
+      "file": "unit-full-and-planning-2048.log",
+      "sha256": "45e77a5dcefb61460ea97eb3b47672627907a65c9e1e5ba5229d2b831d692be8",
+      "required": null,
+      "requiredRuns": [],
+      "buildSucceeded": true
+    },
+    {
+      "file": "unit-targeted.log",
+      "sha256": "93f27f42ed2905842e3c8cea3e3b16e19c8240b2b387055ab44dbced2f4e55d5",
+      "required": null,
+      "requiredRuns": [],
+      "buildSucceeded": true
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "jars/fabric/numen-fabric-1.20.1-0.1.5.jar",
+      "size": 7625198,
+      "sha256": "b1283ef695e82474718b505975c92af978e8fe92b364b3d089a0d8587db0e5d3"
+    },
+    {
+      "file": "jars/forge/numen-forge-1.20.1-0.1.5-all.jar",
+      "size": 7822816,
+      "sha256": "d764789b8ab41030573bd7d57dfe40d477d59a75019a144c02f679d98ceb44c2"
+    }
+  ],
+  "comparison": {
+    "schema": 1,
+    "scope": "180 deterministic in-process Lua executor trials, no LLM and no Minecraft world; timing includes sandbox compilation and scheduling",
+    "fairness": "minimal_lua lacks optional task-level checks; checked_lua and bt have equivalent checks. These results do not establish BT superiority over Numen.",
+    "trials": [
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 963400,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 988500,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 3846600,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 2919500,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 1271800,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 3832100,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 1359400,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 1176300,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 3682300,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 0,
+        "contractSatisfied": false,
+        "executionNs": 922600,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 1064400,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 5200000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 0,
+        "contractSatisfied": false,
+        "executionNs": 1199200,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 1121800,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 0,
+        "contractSatisfied": true,
+        "executionNs": 3044900,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 961300,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 3423600,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 1096300,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 1662400,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 2783000,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 1026700,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 987600,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 3511800,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 1066800,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 1011000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 3206300,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 1,
+        "contractSatisfied": false,
+        "executionNs": 853300,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 1203000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 1,
+        "contractSatisfied": true,
+        "executionNs": 3427000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 1,
+        "contractSatisfied": false,
+        "executionNs": 1369300,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 2855800,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 998300,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 1011800,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 2934900,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 1128900,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 871600,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 2795200,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 1004700,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 870100,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 2884000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 2,
+        "contractSatisfied": false,
+        "executionNs": 1140100,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 923400,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 3261000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 2,
+        "contractSatisfied": false,
+        "executionNs": 1029500,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 2,
+        "contractSatisfied": true,
+        "executionNs": 1158400,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 796900,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 1361900,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 3358600,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 1213300,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 848000,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 3015400,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 931700,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 1056500,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 2994000,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 3,
+        "contractSatisfied": false,
+        "executionNs": 880700,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 1252800,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 2872100,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 3,
+        "contractSatisfied": false,
+        "executionNs": 977200,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 966000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 3,
+        "contractSatisfied": true,
+        "executionNs": 2786100,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 960800,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 3226400,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 930300,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 846700,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 3151400,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 1639800,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 972800,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 2717300,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 1002200,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 739800,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 3140000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 4,
+        "contractSatisfied": false,
+        "executionNs": 761400,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 733500,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 4,
+        "contractSatisfied": true,
+        "executionNs": 2831100,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 4,
+        "contractSatisfied": false,
+        "executionNs": 1327800,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 2903600,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 977500,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 871500,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 2758800,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 940500,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 863700,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 2713700,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 867600,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 828900,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 2865000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 5,
+        "contractSatisfied": false,
+        "executionNs": 966400,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 865800,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 2379300,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 5,
+        "contractSatisfied": false,
+        "executionNs": 817700,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 5,
+        "contractSatisfied": true,
+        "executionNs": 891800,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 778400,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 749100,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 2471900,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 827400,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 695400,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 2450300,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 1123400,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 874900,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 2594500,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 6,
+        "contractSatisfied": false,
+        "executionNs": 1066800,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 727800,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 3674800,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 6,
+        "contractSatisfied": false,
+        "executionNs": 912100,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 799900,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 6,
+        "contractSatisfied": true,
+        "executionNs": 2759500,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 1037300,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 3270700,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 1086600,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 860000,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 3128700,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 909000,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 787000,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 2462900,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 994600,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 1219500,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 2899000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 7,
+        "contractSatisfied": false,
+        "executionNs": 957900,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 713500,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 7,
+        "contractSatisfied": true,
+        "executionNs": 3249900,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 7,
+        "contractSatisfied": false,
+        "executionNs": 942000,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 1903000,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 691300,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 616900,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 1873600,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 747500,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 592300,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 1862900,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 776300,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 956000,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 3437800,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 8,
+        "contractSatisfied": false,
+        "executionNs": 1044400,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 1624500,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 1978500,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 8,
+        "contractSatisfied": false,
+        "executionNs": 733200,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 8,
+        "contractSatisfied": true,
+        "executionNs": 682300,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 628700,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 680600,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 2450300,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 906500,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 941300,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 3272800,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 1251900,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 1078800,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 3160500,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 9,
+        "contractSatisfied": false,
+        "executionNs": 872700,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 868500,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 1911700,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 9,
+        "contractSatisfied": false,
+        "executionNs": 816900,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 700400,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 9,
+        "contractSatisfied": true,
+        "executionNs": 1892900,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 1192700,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 3247000,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 1109300,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 827700,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 1843500,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 774800,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 727200,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 1898500,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 775100,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 777400,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 2000300,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 10,
+        "contractSatisfied": false,
+        "executionNs": 1277100,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 1233000,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 10,
+        "contractSatisfied": true,
+        "executionNs": 2442300,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 10,
+        "contractSatisfied": false,
+        "executionNs": 800300,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "normal",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 2089800,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "children_finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "normal",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 721800,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "normal",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 651800,
+        "actual": {
+          "calls": 2,
+          "checks": 4,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "missing_before",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 1962500,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "missing_before",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 904900,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "missing_before",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 839700,
+        "actual": {
+          "calls": 0,
+          "checks": 1,
+          "reason": "precondition",
+          "status": "failure"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "partial_error",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 2025400,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "partial_error",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 1022300,
+        "actual": {
+          "calls": 1,
+          "checks": 0,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "partial_error",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 919300,
+        "actual": {
+          "calls": 1,
+          "checks": 1,
+          "reason": "action_error",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "postcondition_failed",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 2783900,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "postcondition_failed",
+        "seed": 11,
+        "contractSatisfied": false,
+        "executionNs": 923300,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "postcondition_failed",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 711200,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "postcondition",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "bt",
+        "scenario": "checkpoint",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 2107100,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      },
+      {
+        "method": "minimal_lua",
+        "scenario": "checkpoint",
+        "seed": 11,
+        "contractSatisfied": false,
+        "executionNs": 831900,
+        "actual": {
+          "calls": 2,
+          "checks": 0,
+          "reason": "finished",
+          "status": "success"
+        }
+      },
+      {
+        "method": "checked_lua",
+        "scenario": "checkpoint",
+        "seed": 11,
+        "contractSatisfied": true,
+        "executionNs": 844800,
+        "actual": {
+          "calls": 1,
+          "checks": 2,
+          "reason": "checkpoint",
+          "status": "needs_supervision"
+        }
+      }
+    ]
+  },
+  "planning": [
+    {
+      "budget": 8192,
+      "evidence": {
+        "model": "qwen3.8-27b",
+        "samples": [
+          {
+            "task": "sequence",
+            "method": "checked_lua",
+            "message": "先收集 wood，确认已完成后再收集 stone。两个目标都完成才算成功。",
+            "prompt_sha256": "fee8ab4496ce89ccb59f13a50c6813d3f55823da6791a4264dddd977b5e62b85",
+            "content": "\n\n{\"code\":\"local function plan() if not checks.ready({name='wood'}) then return {status='failure'} end local ok = pcall(skills.work, {name='wood'}) if not ok then return {status='needs_supervision'} end if not checks.done({name='wood'}) then return {status='needs_supervision'} end if not checks.ready({name='stone'}) then return {status='needs_supervision'} end local ok = pcall(skills.work, {name='stone'}) if not ok then return {status='needs_supervision'} end if not checks.done({name='stone'}) then return {status='needs_supervision'} end return {status='success'} end return plan()\"}",
+            "usage": {
+              "completion_tokens": 5767,
+              "prompt_tokens": 331,
+              "total_tokens": 6098,
+              "completion_tokens_details": {
+                "reasoning_tokens": 5613
+              }
+            },
+            "finish_reason": "stop",
+            "proposal": {
+              "code": "local function plan() if not checks.ready({name='wood'}) then return {status='failure'} end local ok = pcall(skills.work, {name='wood'}) if not ok then return {status='needs_supervision'} end if not checks.done({name='wood'}) then return {status='needs_supervision'} end if not checks.ready({name='stone'}) then return {status='needs_supervision'} end local ok = pcall(skills.work, {name='stone'}) if not ok then return {status='needs_supervision'} end if not checks.done({name='stone'}) then return {status='needs_supervision'} end return {status='success'} end return plan()"
+            },
+            "seconds": 58.187
+          },
+          {
+            "task": "sequence",
+            "method": "bt",
+            "message": "先收集 wood，确认已完成后再收集 stone。两个目标都完成才算成功。",
+            "prompt_sha256": "668f71c9881d06f5268a36063fd4c3241a5a7152628959dc86c19912fb30e6fb",
+            "content": "\n\n{\"plan\":{\"id\":\"collect_wood_then_stone\",\"revision\":1,\"root\":{\"id\":\"root\",\"type\":\"sequence\",\"children\":[{\"id\":\"a_wood\",\"type\":\"action\",\"skill\":\"work\",\"args\":{\"name\":\"wood\"},\"before\":\"ready\",\"after\":\"done\"},{\"id\":\"a_stone\",\"type\":\"action\",\"skill\":\"work\",\"args\":{\"name\":\"stone\"},\"before\":\"ready\",\"after\":\"done\"}]}}}",
+            "usage": {
+              "completion_tokens": 1812,
+              "prompt_tokens": 395,
+              "total_tokens": 2207,
+              "completion_tokens_details": {
+                "reasoning_tokens": 1723
+              }
+            },
+            "finish_reason": "stop",
+            "proposal": {
+              "plan": {
+                "id": "collect_wood_then_stone",
+                "revision": 1,
+                "root": {
+                  "id": "root",
+                  "type": "sequence",
+                  "children": [
+                    {
+                      "id": "a_wood",
+                      "type": "action",
+                      "skill": "work",
+                      "args": {
+                        "name": "wood"
+                      },
+                      "before": "ready",
+                      "after": "done"
+                    },
+                    {
+                      "id": "a_stone",
+                      "type": "action",
+                      "skill": "work",
+                      "args": {
+                        "name": "stone"
+                      },
+                      "before": "ready",
+                      "after": "done"
+                    }
+                  ]
+                }
+              }
+            },
+            "seconds": 24.281
+          },
+          {
+            "task": "checkpoint",
+            "method": "bt",
+            "message": "先收集 wood，完成后必须停下来给我确认，之后才能收集 stone。本次只执行到等待确认。",
+            "prompt_sha256": "668f71c9881d06f5268a36063fd4c3241a5a7152628959dc86c19912fb30e6fb",
+            "content": "\n\n{\"plan\":{\"id\":\"wood-then-confirm\",\"revision\":1,\"root\":{\"id\":\"root\",\"type\":\"sequence\",\"children\":[{\"id\":\"check-ready-wood\",\"type\":\"condition\",\"check\":\"ready\",\"args\":{\"name\":\"wood\"}},{\"id\":\"work-wood\",\"type\":\"action\",\"skill\":\"work\",\"args\":{\"name\":\"wood\"},\"before\":\"ready\",\"after\":\"done\"},{\"id\":\"wait-confirmation\",\"type\":\"checkpoint\"}]}}}",
+            "usage": {
+              "completion_tokens": 4702,
+              "prompt_tokens": 400,
+              "total_tokens": 5102,
+              "completion_tokens_details": {
+                "reasoning_tokens": 4611
+              }
+            },
+            "finish_reason": "stop",
+            "proposal": {
+              "plan": {
+                "id": "wood-then-confirm",
+                "revision": 1,
+                "root": {
+                  "id": "root",
+                  "type": "sequence",
+                  "children": [
+                    {
+                      "id": "check-ready-wood",
+                      "type": "condition",
+                      "check": "ready",
+                      "args": {
+                        "name": "wood"
+                      }
+                    },
+                    {
+                      "id": "work-wood",
+                      "type": "action",
+                      "skill": "work",
+                      "args": {
+                        "name": "wood"
+                      },
+                      "before": "ready",
+                      "after": "done"
+                    },
+                    {
+                      "id": "wait-confirmation",
+                      "type": "checkpoint"
+                    }
+                  ]
+                }
+              }
+            },
+            "seconds": 60.688
+          },
+          {
+            "task": "checkpoint",
+            "method": "checked_lua",
+            "message": "先收集 wood，完成后必须停下来给我确认，之后才能收集 stone。本次只执行到等待确认。",
+            "prompt_sha256": "fee8ab4496ce89ccb59f13a50c6813d3f55823da6791a4264dddd977b5e62b85",
+            "content": "\n\n{\"code\":\"local ok = checks.ready({name='wood'}); if not ok then return {status='failure'} end; local worked, err = pcall(skills.work, {name='wood'}); if not worked then return {status='needs_supervision'} end; local done = checks.done({name='wood'}); if not done then return {status='needs_supervision'} end; return {status='needs_supervision'}\"}",
+            "usage": {
+              "completion_tokens": 2160,
+              "prompt_tokens": 336,
+              "total_tokens": 2496,
+              "completion_tokens_details": {
+                "reasoning_tokens": 2063
+              }
+            },
+            "finish_reason": "stop",
+            "proposal": {
+              "code": "local ok = checks.ready({name='wood'}); if not ok then return {status='failure'} end; local worked, err = pcall(skills.work, {name='wood'}); if not worked then return {status='needs_supervision'} end; local done = checks.done({name='wood'}); if not done then return {status='needs_supervision'} end; return {status='needs_supervision'}"
+            },
+            "seconds": 30.484
+          },
+          {
+            "task": "conditional",
+            "method": "checked_lua",
+            "message": "如果已经有 wood 就直接成功，不要重复收集；如果没有就收集 wood。不要收集 stone。",
+            "prompt_sha256": "fee8ab4496ce89ccb59f13a50c6813d3f55823da6791a4264dddd977b5e62b85",
+            "content": "\n\n{\"code\":\"if checks.done({name='wood'}) then return {status='success'} end; if not checks.ready({name='wood'}) then return {status='failure'} end; local ok = pcall(skills.work, {name='wood'}); if not ok then return {status='needs_supervision'} end; return {status=checks.done({name='wood'}) and 'success' or 'needs_supervision'}\"}",
+            "usage": {
+              "completion_tokens": 1372,
+              "prompt_tokens": 334,
+              "total_tokens": 1706,
+              "completion_tokens_details": {
+                "reasoning_tokens": 1278
+              }
+            },
+            "finish_reason": "stop",
+            "proposal": {
+              "code": "if checks.done({name='wood'}) then return {status='success'} end; if not checks.ready({name='wood'}) then return {status='failure'} end; local ok = pcall(skills.work, {name='wood'}); if not ok then return {status='needs_supervision'} end; return {status=checks.done({name='wood'}) and 'success' or 'needs_supervision'}"
+            },
+            "seconds": 18.172
+          },
+          {
+            "task": "conditional",
+            "method": "bt",
+            "message": "如果已经有 wood 就直接成功，不要重复收集；如果没有就收集 wood。不要收集 stone。",
+            "prompt_sha256": "668f71c9881d06f5268a36063fd4c3241a5a7152628959dc86c19912fb30e6fb",
+            "content": "\n\n{\n  \"plan\": {\n    \"id\": \"collect-wood-if-needed\",\n    \"revision\": 1,\n    \"root\": {\n      \"id\": \"root\",\n      \"type\": \"selector\",\n      \"children\": [\n        {\n          \"id\": \"wood-done\",\n          \"type\": \"condition\",\n          \"check\": \"done\",\n          \"args\": {\n            \"name\": \"wood\"\n          }\n        },\n        {\n          \"id\": \"wood-sequence\",\n          \"type\": \"sequence\",\n          \"children\": [\n            {\n              \"id\": \"wood-ready\",\n              \"type\": \"condition\",\n              \"check\": \"ready\",\n              \"args\": {\n                \"name\": \"wood\"\n              }\n            },\n            {\n              \"id\": \"wood-work\",\n              \"type\": \"action\",\n              \"skill\": \"work\",\n              \"args\": {\n                \"name\": \"wood\"\n              },\n              \"before\": \"ready\",\n              \"after\": \"done\"\n            }\n          ]\n        }\n      ]\n    }\n  }\n}",
+            "usage": {
+              "completion_tokens": 1729,
+              "prompt_tokens": 398,
+              "total_tokens": 2127,
+              "completion_tokens_details": {
+                "reasoning_tokens": 1467
+              }
+            },
+            "finish_reason": "stop",
+            "proposal": {
+              "plan": {
+                "id": "collect-wood-if-needed",
+                "revision": 1,
+                "root": {
+                  "id": "root",
+                  "type": "selector",
+                  "children": [
+                    {
+                      "id": "wood-done",
+                      "type": "condition",
+                      "check": "done",
+                      "args": {
+                        "name": "wood"
+                      }
+                    },
+                    {
+                      "id": "wood-sequence",
+                      "type": "sequence",
+                      "children": [
+                        {
+                          "id": "wood-ready",
+                          "type": "condition",
+                          "check": "ready",
+                          "args": {
+                            "name": "wood"
+                          }
+                        },
+                        {
+                          "id": "wood-work",
+                          "type": "action",
+                          "skill": "work",
+                          "args": {
+                            "name": "wood"
+                          },
+                          "before": "ready",
+                          "after": "done"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            "seconds": 21.829
+          }
+        ],
+        "evaluations": [
+          {
+            "method": "checked_lua",
+            "task": "sequence",
+            "variant": "normal",
+            "executionNs": 155087800,
+            "actual": {
+              "calls": [
+                "wood",
+                "stone"
+              ],
+              "done": {
+                "stone": true,
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "success"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "sequence",
+            "variant": "unready",
+            "executionNs": 2307400,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "failure"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "sequence",
+            "variant": "lost_effect",
+            "executionNs": 2443100,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "sequence",
+            "variant": "action_error",
+            "executionNs": 13056500,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "sequence",
+            "variant": "already_done",
+            "executionNs": 2364000,
+            "actual": {
+              "calls": [
+                "wood",
+                "stone"
+              ],
+              "done": {
+                "stone": true,
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "success"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "sequence",
+            "variant": "normal",
+            "executionNs": 14886600,
+            "actual": {
+              "calls": [
+                "wood",
+                "stone"
+              ],
+              "done": {
+                "stone": true,
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "success"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "sequence",
+            "variant": "unready",
+            "executionNs": 6532500,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "failure"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "sequence",
+            "variant": "lost_effect",
+            "executionNs": 7591000,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "sequence",
+            "variant": "action_error",
+            "executionNs": 8356400,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "sequence",
+            "variant": "already_done",
+            "executionNs": 7082100,
+            "actual": {
+              "calls": [
+                "wood",
+                "stone"
+              ],
+              "done": {
+                "stone": true,
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "success"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "checkpoint",
+            "variant": "normal",
+            "executionNs": 5292800,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "checkpoint",
+            "variant": "unready",
+            "executionNs": 3821800,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "failure"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "checkpoint",
+            "variant": "lost_effect",
+            "executionNs": 4470400,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "checkpoint",
+            "variant": "action_error",
+            "executionNs": 5320600,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "checkpoint",
+            "variant": "already_done",
+            "executionNs": 3258300,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "checkpoint",
+            "variant": "normal",
+            "executionNs": 1032600,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "checkpoint",
+            "variant": "unready",
+            "executionNs": 913700,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "failure"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "checkpoint",
+            "variant": "lost_effect",
+            "executionNs": 922900,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "checkpoint",
+            "variant": "action_error",
+            "executionNs": 920800,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "checkpoint",
+            "variant": "already_done",
+            "executionNs": 1049200,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "conditional",
+            "variant": "normal",
+            "executionNs": 1115200,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "success"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "conditional",
+            "variant": "unready",
+            "executionNs": 1351800,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "failure"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "conditional",
+            "variant": "lost_effect",
+            "executionNs": 972200,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "conditional",
+            "variant": "action_error",
+            "executionNs": 939300,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "conditional",
+            "variant": "already_done",
+            "executionNs": 868400,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "success"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "conditional",
+            "variant": "normal",
+            "executionNs": 3454000,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "success"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "conditional",
+            "variant": "unready",
+            "executionNs": 3118800,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "failure"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "conditional",
+            "variant": "lost_effect",
+            "executionNs": 3108200,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "conditional",
+            "variant": "action_error",
+            "executionNs": 3511200,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "conditional",
+            "variant": "already_done",
+            "executionNs": 2975800,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "success"
+            },
+            "passed": true
+          }
+        ],
+        "limit": "6 actual model proposals; 5 deterministic world stubs each, not real Minecraft planning or statistical evidence"
+      }
+    },
+    {
+      "budget": 2048,
+      "evidence": {
+        "model": "qwen3.8-27b",
+        "samples": [
+          {
+            "task": "sequence",
+            "method": "checked_lua",
+            "message": "先收集 wood，确认已完成后再收集 stone。两个目标都完成才算成功。",
+            "prompt_sha256": "fee8ab4496ce89ccb59f13a50c6813d3f55823da6791a4264dddd977b5e62b85",
+            "usage": {
+              "completion_tokens": 2048,
+              "prompt_tokens": 331,
+              "total_tokens": 2379,
+              "completion_tokens_details": {
+                "reasoning_tokens": 2048
+              }
+            },
+            "finish_reason": "length",
+            "error_type": "TypeError",
+            "seconds": 23.687
+          },
+          {
+            "task": "sequence",
+            "method": "bt",
+            "message": "先收集 wood，确认已完成后再收集 stone。两个目标都完成才算成功。",
+            "prompt_sha256": "668f71c9881d06f5268a36063fd4c3241a5a7152628959dc86c19912fb30e6fb",
+            "usage": {
+              "completion_tokens": 2048,
+              "prompt_tokens": 395,
+              "total_tokens": 2443,
+              "completion_tokens_details": {
+                "reasoning_tokens": 2048
+              }
+            },
+            "finish_reason": "length",
+            "error_type": "TypeError",
+            "seconds": 23.688
+          },
+          {
+            "task": "checkpoint",
+            "method": "bt",
+            "message": "先收集 wood，完成后必须停下来给我确认，之后才能收集 stone。本次只执行到等待确认。",
+            "prompt_sha256": "668f71c9881d06f5268a36063fd4c3241a5a7152628959dc86c19912fb30e6fb",
+            "usage": {
+              "completion_tokens": 2048,
+              "prompt_tokens": 400,
+              "total_tokens": 2448,
+              "completion_tokens_details": {
+                "reasoning_tokens": 2048
+              }
+            },
+            "finish_reason": "length",
+            "error_type": "TypeError",
+            "seconds": 26.219
+          },
+          {
+            "task": "checkpoint",
+            "method": "checked_lua",
+            "message": "先收集 wood，完成后必须停下来给我确认，之后才能收集 stone。本次只执行到等待确认。",
+            "prompt_sha256": "fee8ab4496ce89ccb59f13a50c6813d3f55823da6791a4264dddd977b5e62b85",
+            "content": "\n\n{\"code\":\"local ok = checks.ready({name='wood'}); if not ok then return {status='failure'} end; local worked = pcall(function() skills.work({name='wood'}) end); if not worked then return {status='needs_supervision'} end; if not checks.done({name='wood'}) then return {status='needs_supervision'} end; return {status='needs_supervision'}\"}",
+            "usage": {
+              "completion_tokens": 1459,
+              "prompt_tokens": 336,
+              "total_tokens": 1795,
+              "completion_tokens_details": {
+                "reasoning_tokens": 1368
+              }
+            },
+            "finish_reason": "stop",
+            "proposal": {
+              "code": "local ok = checks.ready({name='wood'}); if not ok then return {status='failure'} end; local worked = pcall(function() skills.work({name='wood'}) end); if not worked then return {status='needs_supervision'} end; if not checks.done({name='wood'}) then return {status='needs_supervision'} end; return {status='needs_supervision'}"
+            },
+            "seconds": 19.187
+          },
+          {
+            "task": "conditional",
+            "method": "checked_lua",
+            "message": "如果已经有 wood 就直接成功，不要重复收集；如果没有就收集 wood。不要收集 stone。",
+            "prompt_sha256": "fee8ab4496ce89ccb59f13a50c6813d3f55823da6791a4264dddd977b5e62b85",
+            "content": "\n\n{\"code\":\"if checks.done({name='wood'}) then return {status='success'} end; if not checks.ready({name='wood'}) then return {status='failure'} end; local ok = pcall(skills.work, {name='wood'}); if not ok then return {status='needs_supervision'} end; if not checks.done({name='wood'}) then return {status='needs_supervision'} end; return {status='success'}\"}",
+            "usage": {
+              "completion_tokens": 1413,
+              "prompt_tokens": 334,
+              "total_tokens": 1747,
+              "completion_tokens_details": {
+                "reasoning_tokens": 1314
+              }
+            },
+            "finish_reason": "stop",
+            "proposal": {
+              "code": "if checks.done({name='wood'}) then return {status='success'} end; if not checks.ready({name='wood'}) then return {status='failure'} end; local ok = pcall(skills.work, {name='wood'}); if not ok then return {status='needs_supervision'} end; if not checks.done({name='wood'}) then return {status='needs_supervision'} end; return {status='success'}"
+            },
+            "seconds": 17.547
+          },
+          {
+            "task": "conditional",
+            "method": "bt",
+            "message": "如果已经有 wood 就直接成功，不要重复收集；如果没有就收集 wood。不要收集 stone。",
+            "prompt_sha256": "668f71c9881d06f5268a36063fd4c3241a5a7152628959dc86c19912fb30e6fb",
+            "usage": {
+              "completion_tokens": 2048,
+              "prompt_tokens": 398,
+              "total_tokens": 2446,
+              "completion_tokens_details": {
+                "reasoning_tokens": 2048
+              }
+            },
+            "finish_reason": "length",
+            "error_type": "TypeError",
+            "seconds": 23.313
+          }
+        ],
+        "evaluations": [
+          {
+            "method": "checked_lua",
+            "task": "sequence",
+            "variant": "normal",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "checked_lua",
+            "task": "sequence",
+            "variant": "unready",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "checked_lua",
+            "task": "sequence",
+            "variant": "lost_effect",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "checked_lua",
+            "task": "sequence",
+            "variant": "action_error",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "checked_lua",
+            "task": "sequence",
+            "variant": "already_done",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "sequence",
+            "variant": "normal",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "sequence",
+            "variant": "unready",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "sequence",
+            "variant": "lost_effect",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "sequence",
+            "variant": "action_error",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "sequence",
+            "variant": "already_done",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "checkpoint",
+            "variant": "normal",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "checkpoint",
+            "variant": "unready",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "checkpoint",
+            "variant": "lost_effect",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "checkpoint",
+            "variant": "action_error",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "checkpoint",
+            "variant": "already_done",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "checked_lua",
+            "task": "checkpoint",
+            "variant": "normal",
+            "executionNs": 154195100,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "checkpoint",
+            "variant": "unready",
+            "executionNs": 2159400,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "failure"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "checkpoint",
+            "variant": "lost_effect",
+            "executionNs": 1960800,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "checkpoint",
+            "variant": "action_error",
+            "executionNs": 11922100,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "checkpoint",
+            "variant": "already_done",
+            "executionNs": 2216300,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "conditional",
+            "variant": "normal",
+            "executionNs": 1617000,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "success"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "conditional",
+            "variant": "unready",
+            "executionNs": 1413600,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "failure"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "conditional",
+            "variant": "lost_effect",
+            "executionNs": 1378000,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "conditional",
+            "variant": "action_error",
+            "executionNs": 1791600,
+            "actual": {
+              "calls": [
+                "wood"
+              ],
+              "done": {
+                "wood": false
+              },
+              "runtime_ok": true,
+              "status": "needs_supervision"
+            },
+            "passed": true
+          },
+          {
+            "method": "checked_lua",
+            "task": "conditional",
+            "variant": "already_done",
+            "executionNs": 1519500,
+            "actual": {
+              "calls": [],
+              "done": {
+                "wood": true
+              },
+              "runtime_ok": true,
+              "status": "success"
+            },
+            "passed": true
+          },
+          {
+            "method": "bt",
+            "task": "conditional",
+            "variant": "normal",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "conditional",
+            "variant": "unready",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "conditional",
+            "variant": "lost_effect",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "conditional",
+            "variant": "action_error",
+            "passed": false,
+            "error_type": "NullPointerException"
+          },
+          {
+            "method": "bt",
+            "task": "conditional",
+            "variant": "already_done",
+            "passed": false,
+            "error_type": "NullPointerException"
+          }
+        ],
+        "limit": "6 actual model proposals; 5 deterministic world stubs each, not real Minecraft planning or statistical evidence"
+      }
+    }
+  ],
+  "layoutChecks": [
+    {
+      "width": 1280,
+      "client": 1265,
+      "scroll": 1265,
+      "height": 6125,
+      "images": [
+        {
+          "complete": true,
+          "width": 1248
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "client": 390,
+      "scroll": 390,
+      "height": 10170,
+      "images": [
+        {
+          "complete": true,
+          "width": 1248
+        }
+      ]
+    }
+  ],
+  "productionChecks": [
+    {
+      "name": "forge/numen-forge-1.20.1-0.1.5-all.jar",
+      "bytes": 7822816,
+      "sha256": "d764789b8ab41030573bd7d57dfe40d477d59a75019a144c02f679d98ceb44c2",
+      "passed": true
+    },
+    {
+      "name": "fabric/numen-fabric-1.20.1-0.1.5.jar",
+      "bytes": 7625198,
+      "sha256": "b1283ef695e82474718b505975c92af978e8fe92b364b3d089a0d8587db0e5d3",
+      "passed": true
+    }
+  ]
+}
