@@ -151,6 +151,16 @@ test {
     useJUnitPlatform()
 }
 
+// Opt-in paired model proposals; the executor reads evidence only and never contacts a model or reads keys.
+tasks.register('btPlanningProbe', JavaExec) {
+    group = 'verification'
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.dwinovo.numen.tools.BehaviorPlanningProbe'
+    args rootProject.file(providers.gradleProperty('btInput').getOrElse('build/bt-verification/model-proposals.json')),
+         rootProject.file(providers.gradleProperty('btOutput').getOrElse('build/bt-verification/model-evaluations.json'))
+}
+
 // API 体检报告任务(定义见 buildSrc 的 numen-api-lint):入口是本模块单测源码集里的 ApiLintReport,插件各自一个
 pluginManager.apply('numen-api-lint')
 tasks.named('apiLintReport') { mainClass = 'com.dwinovo.numen.ApiLintReport' }
