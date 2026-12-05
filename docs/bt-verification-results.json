@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T11:42:40.097179+08:00",
+  "generated": "2026-12-05T11:44:25.897444+08:00",
   "baseline": "27b6376afbb0428cb88a56edc152b4cf87a7702c",
-  "source": "8c570a44df0938251beaf8f8bc532486a73e2368",
+  "source": "42db1820d34f1354ef1ae814d8960d1ef6c30171",
   "units": [
     {
       "module": "agent",
@@ -83,6 +83,13 @@
         463
       ],
       "buildSucceeded": true
+    },
+    {
+      "file": "packaging-first-failed.log",
+      "sha256": "2e0c5dd1f8ad4659da9e987e13ef0fb45fc4e7e4b9dd7c753e4b570e70063940",
+      "required": null,
+      "requiredRuns": [],
+      "buildSucceeded": false
     },
     {
       "file": "prepare-release-and-planning-8192.log",

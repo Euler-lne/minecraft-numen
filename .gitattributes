@@ -4,6 +4,7 @@
 *.java text eol=lf
 *.gradle text eol=crlf
 *.png binary
+assets/diagrams/bt/*.pdf binary
 *.gif binary
 *.webp binary
 *.jpg binary

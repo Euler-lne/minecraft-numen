@@ -101,7 +101,11 @@ def draw(lang):
     text(1171,270,'完成 / 修复 / 需监督' if zh else
          'Completion / repair / supervision',10,color=muted,rotation=90)
     for extension in ['png','svg','pdf']:
-        fig.savefig(OUT/f'numen-bt-proposal-{lang}.{extension}',dpi=180,facecolor='white')
+        path = OUT/f'numen-bt-proposal-{lang}.{extension}'
+        fig.savefig(path,dpi=180,facecolor='white')
+        if extension == 'svg':
+            path.write_text('\n'.join(line.rstrip() for line in path.read_text(encoding='utf-8').splitlines())+'\n',
+                            encoding='utf-8',newline='\n')
     plt.close(fig)
 
 

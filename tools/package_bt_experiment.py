@@ -100,6 +100,10 @@ def main():
         with zipfile.ZipFile(io.BytesIO(archive.read('Numen-BT-Experiment/source/minecraft-numen-source.zip'))) as code:
             assert code.testzip() is None
             assert code.read('minecraft-numen/docs/bt-verification.html') == (REPO/'docs/bt-verification.html').read_bytes()
+            for path in (REPO/'assets/diagrams/bt').iterdir():
+                assert code.read('minecraft-numen/'+path.relative_to(REPO).as_posix()) == path.read_bytes(), path.name
+            module='numen/common/src/main/resources/numen/modules/numen/bt.lua'
+            assert code.read('minecraft-numen/'+module) == (REPO/module).read_bytes()
     package.with_suffix('.sha256.txt').write_text(sha(package)+'  '+package.name+'\n', encoding='ascii')
     print(json.dumps(dict(package=str(package), MiB=round(package.stat().st_size/1048576, 2), source_commit=source_commit,
                           sha256=sha(package), files_verified=len(files)), ensure_ascii=False))

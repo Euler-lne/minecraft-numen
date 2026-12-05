@@ -53,7 +53,7 @@ def main():
                    source=subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip(),
                    units=units, logs=logs, artifacts=artifacts, comparison=comparison, planning=planning,
                    layoutChecks=layout, productionChecks=production)
-    (OUT / 'bt-verification-results.json').write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding='utf-8')
+    (OUT / 'bt-verification-results.json').write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding='utf-8', newline='\n')
     names = {'minimal_lua': '最简顺序 Lua', 'checked_lua': '同等检查 Lua', 'bt': 'BT 模块'}
     scenarios = {'normal': '正常完成', 'missing_before': '启动前缺条件', 'partial_error': '动作部分失败',
                  'postcondition_failed': '效果未达到目标', 'checkpoint': '要求中途监督'}
@@ -110,7 +110,7 @@ def main():
 <p><b>当前使用选择：</b>稳定流程继续用现有 Lua。BT 作为复杂组合任务的可选实验模块；没有足够证据把它强制用于每个任务。要评估自动规划质量，后续必须加入真实模型生成与更广的配对任务。</p>
 __PLANNING_SECTION__<details><summary>全部 180 次原始执行结果</summary><div class="scroll"><table><tr><th>参数组</th><th>方法</th><th>情境</th><th>实际状态</th><th>工作次数</th><th>本次 ms</th></tr>__RAW__</table></div></details></section>
 <section id="tests"><h2>04 / 软件测试与实际游戏服务器</h2><p>新增 BT/执行对照单元用例 30 项，其余为既有回归，不把 2081 项全部算作新功能测试。覆盖：完整树预检、无效引用、非法类型、条件真假、API 延续、权限错误、部分失败不自动改走别的动作、监督点、版本变化、世界变化后拒绝盲目续跑。GameTest：真实世界动作、效果确认、监督边界、避免重复执行、原有停止路径和原生 Lua 对照。</p><p class="muted">服务器平台：Minecraft 1.20.1、Forge 47.4.10 / Fabric Loader 0.15.11；日常游戏环境仍需实机验收。完整双平台日志的通过数为两个平台之和，结构化数据保留各次原始计数；阶段性日志之间有重叠，不累加冒充独立用例。</p><div class="scroll"><table><tr><th>模块</th><th>用例</th><th>失败/错误</th><th>跳过</th></tr>__UNITS__</table></div><h3>本次构建与服务器证据</h3><div class="scroll"><table><tr><th>日志</th><th>服务器必需项通过数</th><th>构建状态</th><th>SHA-256 前缀</th></tr>__LOGS__</table></div>
-<h3>失败与修正记录（保留原始失败）</h3><ul><li><b>首轮单测 2 项失败：</b>参数化测试把破坏计划的语句与下一句直接拼接，形成 truelocal / planlocal 标识符。补上换行，测试断言不变。</li><li><b>首轮真实服务器 12 个实例失败：</b>三条新用例各四份误读 Java 字段 isAir，实际 Lua 字段为 is_air，条件返回 nil。BT 拒绝了非布尔检查并停止；按已有接口契约修正用例后验证。</li><li><b>控制流审查：</b>恢复 selector 时，如果之前的分支条件变化，不能悄悄转到另一个世界动作。保存已选分支，失效返回 branch_invalidated，并新增断言后重新验证最终实现。</li><li><b>构建环境：</b>首次使用了缺少依赖的默认 Gradle 缓存；改用项目已有离线缓存，并固定 UTF-8。未更改依赖版本或跳过测试。</li><li><b>模型输出预算：</b>2048 阶段的截断保留为失败；8192 为另一完整实验，不能混挑两轮的成功样本。</li></ul>
+<h3>失败与修正记录（保留原始失败）</h3><ul><li><b>首轮单测 2 项失败：</b>参数化测试把破坏计划的语句与下一句直接拼接，形成 truelocal / planlocal 标识符。补上换行，测试断言不变。</li><li><b>首轮真实服务器 12 个实例失败：</b>三条新用例各四份误读 Java 字段 isAir，实际 Lua 字段为 is_air，条件返回 nil。BT 拒绝了非布尔检查并停止；按已有接口契约修正用例后验证。</li><li><b>控制流审查：</b>恢复 selector 时，如果之前的分支条件变化，不能悄悄转到另一个世界动作。保存已选分支，失效返回 branch_invalidated，并新增断言后重新验证最终实现。</li><li><b>构建环境：</b>首次使用了缺少依赖的默认 Gradle 缓存；改用项目已有离线缓存，并固定 UTF-8。未更改依赖版本或跳过测试。</li><li><b>模型输出预算：</b>2048 阶段的截断保留为失败；8192 为另一完整实验，不能混挑两轮的成功样本。</li><li><b>源码包字节校验失败：</b>Windows 报告输出换行与 Git 归档不同；仓库全文件文本规则还影响了未声明为二进制的中文 PDF。统一生成文本为 LF，对图中 PDF 单独声明二进制，再核对归档与工作文件；未放松一致性断言。</li></ul>
 <p class="callout warning"><b>边界：</b>真实模型只有小规模规划抽样，没有模型驱动的完整 Minecraft 任务对照，没有两个图形客户端联机截图验收，也没有独立统计显著性或跨硬件测量。本报告是工程证据，不是论文级算法优越性证明。</p></section>
 <section id="research"><h2>05 / 这是新框架吗？能发论文吗？</h2><p>这是 Numen 上的任务编排扩展。形成框架不等于形成新方法，BT 与 LLM 的结合已有工作。当前结果支持继续探索，但不足以宣称新颖或优于现有方法。</p><ul><li><a href="https://ijcai.org/proceedings/2024/755">LLM + OBTEA · IJCAI 2024</a>：语言意图、形式目标与行为树规划。</li><li><a href="https://ijcai.org/proceedings/2025/980">Code-BT · IJCAI 2025</a>：API 选择、代码生成与 BT 构建。</li><li><a href="https://arxiv.org/abs/2603.01113">From Dialogue to Execution · 2026 预印本</a>：对话规划、BT 长任务与恢复已有相近研究。</li><li><a href="https://www.behaviortree.dev/docs/guides/asynchronous_nodes/">BehaviorTree.CPP 官方文档</a>：长动作必须非阻塞，树结构本身不能防止阻塞。</li></ul><p>更具体的研究方向：多人授权约束下，结合监督需求、计划有效性与执行回执安排对话和重规划。需要同等技能/检查的 Lua 强基线、多模型、多世界种子、真实生成任务，并测成功率、P95 对话/监督延迟、令牌、恢复成本、重复与未授权动作。</p><p><b>Lua 学习说明：</b>Numen 已有临时 Lua 编程和 <code>numen.module.save</code> 持久模块；临时脚本不是自动保存，编译通过也不是技能可靠性的证明。详见实现说明。</p></section>
 <section id="release"><h2>06 / 实验包与可复现数据</h2><div class="scroll"><table><tr><th>文件</th><th>字节</th><th>SHA-256</th></tr>__JARS__</table></div><p>实验包保持项目版本号 0.1.5，通过分支、目录与校验值区分；不要与稳定 JAR 同时装入 mods。没有自动替换正在使用的客户端或稳定发布包。</p><p><a href="bt-verification-results.json">完整结构化数据</a> · <a href="behavior-tree-experiment.md">复现步骤 / 使用限制 / 技能保存</a></p><p class="foot">生成：__DATE__<br>基线：__BASELINE__<br>报告生成时 HEAD：__SOURCE__。报告文档可在后续提交单独更新，不宣称所有证据来自尚不存在的最终提交。原始日志保留在本地 build/bt-verification。</p></section></main></html>'''
@@ -120,7 +120,7 @@ __PLANNING_SECTION__<details><summary>全部 180 次原始执行结果</summary>
                     '__DATE__': h(results['generated']), '__BASELINE__': results['baseline'], '__SOURCE__': results['source']}
     for key, value in replacements.items():
         document = document.replace(key, value)
-    (OUT / 'bt-verification.html').write_text(document, encoding='utf-8')
+    (OUT / 'bt-verification.html').write_text(document, encoding='utf-8', newline='\n')
     print(json.dumps(dict(units=total, comparison=aggregates, logs=logs, artifacts=artifacts), ensure_ascii=False))
 
 
